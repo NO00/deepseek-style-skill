@@ -1,0 +1,8 @@
+interface:
+  display_name: "DeepSeek Style"
+  short_description: "Reshape GPT, Claude, or Gemini Chinese writing into authentic DeepSeek prose (v3-tech, r1-essay, direct) with deterministic style-fingerprint checks."
+  brand_color: "#4D6BFE"
+  default_prompt: "Use $deepseek-style to rewrite this Chinese text in DeepSeek style (mode: v3-tech / r1-essay / direct), then verify with style_audit.py."
+
+policy:
+  allow_implicit_invocation: true
