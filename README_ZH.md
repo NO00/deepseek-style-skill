@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B%20stdlib%20only-3776AB?style=flat-square)](deepseek-style/scripts/style_audit.py)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-4D6BFE?style=flat-square)](deepseek-style/SKILL.md)
-[![Agensi Marketplace](https://img.shields.io/badge/Agensi-一键安装与支持作者-111827?style=flat-square)](https://www.agensi.io/r/WICKMENG)
+[![Agensi Marketplace](https://img.shields.io/badge/Agensi-一键安装与支持作者-111827?style=flat-square)](https://www.agensi.io/r/WICKMENG?to=/skills/deepseek-style&utm_source=github)
 
 [English](README.md) · **简体中文**
 
@@ -89,7 +89,7 @@ npx skills add NO00/deepseek-style-skill
 
 本 Skill 核心代码采用 MIT 协议完全开源；如果你想在 Agensi 平台跨 Agent 一键同步加载，或顺手请作者喝杯咖啡支持后续语料校准与新模式更新，欢迎通过官方页面获取：
 
-👉 **[在 Agensi 获取 DeepSeek Style](https://www.agensi.io/r/WICKMENG)**
+👉 **[在 Agensi 获取 DeepSeek Style](https://www.agensi.io/r/WICKMENG?to=/skills/deepseek-style&utm_source=github)**
 
 ### 方式三：手动克隆并复制到 Agent Skills 目录
 

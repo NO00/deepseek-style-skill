@@ -12,7 +12,7 @@ Cross-platform Agent Skill for Antigravity · Claude Code · Codex · Cursor · 
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B%20stdlib%20only-3776AB?style=flat-square)](deepseek-style/scripts/style_audit.py)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-4D6BFE?style=flat-square)](deepseek-style/SKILL.md)
-[![Agensi Marketplace](https://img.shields.io/badge/Agensi-One--Click%20Install-111827?style=flat-square)](https://www.agensi.io/r/WICKMENG)
+[![Agensi Marketplace](https://img.shields.io/badge/Agensi-One--Click%20Install-111827?style=flat-square)](https://www.agensi.io/r/WICKMENG?to=/skills/deepseek-style&utm_source=github)
 
 **English** · [简体中文](README_ZH.md)
 
@@ -80,7 +80,7 @@ npx skills add NO00/deepseek-style-skill
 
 Want instant cross-agent loading on Agensi — or just want to buy the author a coffee to support new modes and corpus updates? Get the official listing here:
 
-👉 **[Get DeepSeek Style on Agensi](https://www.agensi.io/r/WICKMENG)**
+👉 **[Get DeepSeek Style on Agensi](https://www.agensi.io/r/WICKMENG?to=/skills/deepseek-style&utm_source=github)**
 
 ### Option 3: Manual Clone
 
